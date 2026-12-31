@@ -11,7 +11,7 @@
 
 <sub>building software · researching the web · making things</sub>
 
-<p>✉️ hello[at]h3xxy.online &nbsp;·&nbsp; 🌐 <a href="https://h3xxy.online">h3xxy.online</a></p>
+<p>✉️ h3xxy[at]ngas.tech &nbsp;·&nbsp; 🌐 <a href="https://ngas.tech">ngas.tech</a></p>
 
 <br><br>
 
@@ -50,7 +50,7 @@ and work on projects that interest me.
 <br>
 
 `Software` · `OSINT` · `Linux`<br>
-`Game Development` · `Music` · `Creative Tech`
+`Reverse Engineering` · `Music` · `Creative Tech`
 
 <br><br>
 
